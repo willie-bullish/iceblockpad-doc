@@ -1,0 +1,96 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-93c69a95d2bd8711.js",
+      "static/chunks/4bd1b696-81c83e8112a2ddf3.js",
+      "static/chunks/587-9e39748da1826467.js",
+      "static/chunks/main-app-7f67108793295364.js",
+      "static/chunks/app/_not-found/page-14701c4c4bb3d6b9.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-93c69a95d2bd8711.js",
+      "static/chunks/4bd1b696-81c83e8112a2ddf3.js",
+      "static/chunks/587-9e39748da1826467.js",
+      "static/chunks/main-app-7f67108793295364.js",
+      "static/css/a80ad9e3e8578391.css",
+      "static/chunks/app/layout-2e7a69fc943acc9c.js"
+    ],
+    "/dex/page": [
+      "static/chunks/webpack-93c69a95d2bd8711.js",
+      "static/chunks/4bd1b696-81c83e8112a2ddf3.js",
+      "static/chunks/587-9e39748da1826467.js",
+      "static/chunks/main-app-7f67108793295364.js",
+      "static/chunks/app/dex/page-8db2fccc20220525.js"
+    ],
+    "/community/page": [
+      "static/chunks/webpack-93c69a95d2bd8711.js",
+      "static/chunks/4bd1b696-81c83e8112a2ddf3.js",
+      "static/chunks/587-9e39748da1826467.js",
+      "static/chunks/main-app-7f67108793295364.js",
+      "static/chunks/app/community/page-bf48da3e4c7453d8.js"
+    ],
+    "/mission&vision/page": [
+      "static/chunks/webpack-93c69a95d2bd8711.js",
+      "static/chunks/4bd1b696-81c83e8112a2ddf3.js",
+      "static/chunks/587-9e39748da1826467.js",
+      "static/chunks/main-app-7f67108793295364.js",
+      "static/chunks/app/mission&vision/page-deed6d50ddedf968.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-93c69a95d2bd8711.js",
+      "static/chunks/4bd1b696-81c83e8112a2ddf3.js",
+      "static/chunks/587-9e39748da1826467.js",
+      "static/chunks/main-app-7f67108793295364.js",
+      "static/chunks/app/page-5d8e387e925767b4.js"
+    ],
+    "/nft-launchpad/page": [
+      "static/chunks/webpack-93c69a95d2bd8711.js",
+      "static/chunks/4bd1b696-81c83e8112a2ddf3.js",
+      "static/chunks/587-9e39748da1826467.js",
+      "static/chunks/main-app-7f67108793295364.js",
+      "static/chunks/app/nft-launchpad/page-5879345a2a26f2a8.js"
+    ],
+    "/road-map/page": [
+      "static/chunks/webpack-93c69a95d2bd8711.js",
+      "static/chunks/4bd1b696-81c83e8112a2ddf3.js",
+      "static/chunks/587-9e39748da1826467.js",
+      "static/chunks/main-app-7f67108793295364.js",
+      "static/chunks/app/road-map/page-d2373c5417af928d.js"
+    ],
+    "/unique-features/page": [
+      "static/chunks/webpack-93c69a95d2bd8711.js",
+      "static/chunks/4bd1b696-81c83e8112a2ddf3.js",
+      "static/chunks/587-9e39748da1826467.js",
+      "static/chunks/main-app-7f67108793295364.js",
+      "static/chunks/app/unique-features/page-5606b176d52ca432.js"
+    ],
+    "/token-launchpad/page": [
+      "static/chunks/webpack-93c69a95d2bd8711.js",
+      "static/chunks/4bd1b696-81c83e8112a2ddf3.js",
+      "static/chunks/587-9e39748da1826467.js",
+      "static/chunks/main-app-7f67108793295364.js",
+      "static/chunks/app/token-launchpad/page-8499b57a971f117b.js"
+    ],
+    "/tokenomics/page": [
+      "static/chunks/webpack-93c69a95d2bd8711.js",
+      "static/chunks/4bd1b696-81c83e8112a2ddf3.js",
+      "static/chunks/587-9e39748da1826467.js",
+      "static/chunks/main-app-7f67108793295364.js",
+      "static/chunks/app/tokenomics/page-0563ca0898929023.js"
+    ],
+    "/pioneer-nft/page": [
+      "static/chunks/webpack-93c69a95d2bd8711.js",
+      "static/chunks/4bd1b696-81c83e8112a2ddf3.js",
+      "static/chunks/587-9e39748da1826467.js",
+      "static/chunks/main-app-7f67108793295364.js",
+      "static/chunks/app/pioneer-nft/page-51774fbb755cee53.js"
+    ],
+    "/white-paper/page": [
+      "static/chunks/webpack-93c69a95d2bd8711.js",
+      "static/chunks/4bd1b696-81c83e8112a2ddf3.js",
+      "static/chunks/587-9e39748da1826467.js",
+      "static/chunks/main-app-7f67108793295364.js",
+      "static/chunks/app/white-paper/page-a5e58844aafd482e.js"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding-top: 4rem; /* Add space for the mobile menu button */
+}
+
+@media (min-width: 768px) {
+  .layout {
+    flex-direction: row;
+    padding-top: 0; /* Remove padding on desktop */
+  }
+}
+
+.main-content {
+  flex: 1;
+  padding: 1rem;
+  width: 100%;
+  transition: margin-left 0.3s ease-in-out;
+}
+
+@media (min-width: 640px) {
+  .main-content {
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .main-content {
+    padding: 2rem;
+    margin-left: 0; /* Remove the margin that was creating the gap */
+  }
+}
+
+@media (min-width: 1024px) {
+  .main-content {
+    padding: 2.5rem 3rem;
+  }
+} 

@@ -1,0 +1,15 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/dex/page": "/dex",
+  "/community/page": "/community",
+  "/mission&vision/page": "/mission&vision",
+  "/page": "/",
+  "/nft-launchpad/page": "/nft-launchpad",
+  "/road-map/page": "/road-map",
+  "/unique-features/page": "/unique-features",
+  "/token-launchpad/page": "/token-launchpad",
+  "/tokenomics/page": "/tokenomics",
+  "/pioneer-nft/page": "/pioneer-nft",
+  "/white-paper/page": "/white-paper"
+}
